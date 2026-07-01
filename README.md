@@ -3,10 +3,10 @@
 
 
 Emporium IMS
-Emporium IMS is a web application that provides a platform for users to explore and manage godowns (warehouses) and their associated items. The application features a responsive design and a backend powered by FastAPI and MongoDB.
+Emporium IMS is a web application that provides a platform for users to explore and manage godowns (warehouses) and their associated items. The application features a responsive design, user authentication, and a backend powered by FastAPI and MongoDB.
 
 Features
-
+Firebase Authentication: Secure user authentication and route protection using Firebase Auth.
 Backend with FastAPI: A robust backend server built with FastAPI.
 MongoDB Integration: Data storage and retrieval using MongoDB.
 Framer Motion Animations: Smooth animations for UI components.
@@ -18,6 +18,7 @@ Frontend:
 React.js with TypeScript
 Tailwind CSS for styling
 Framer Motion for animations
+Firebase Auth for authentication
 
 Backend:
 FastAPI for building APIs
